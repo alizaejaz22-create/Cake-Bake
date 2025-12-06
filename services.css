@@ -1,0 +1,327 @@
+
+
+*{   
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu-box{
+    z-index: 1;
+}
+
+.navbar{
+    background-color: #FFEDDD;
+}
+
+ .font{
+    font-family: Charlemagne Std;
+    font-weight: 300px;
+    font-size: 20px;
+ }
+
+.color{
+    color: black;
+}
+
+.nav-link{
+    margin-right: 10px;
+    margin-left: 10px;
+    color: rgb(5, 5, 5);
+    text-transform: uppercase;
+    
+}
+.nav-link:hover{
+   color: #dd1d50!important;
+}
+.header{
+    width: 100%;
+    height: auto;
+    background-color: #FFEDDD;
+}
+
+.shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(0,0,0,.075)!important;
+}
+    ul .color{
+        color: black !important;
+    }
+
+
+.h-row{
+    height: 500px;
+    width: 700px;
+   color: white;
+   margin-bottom: 180px;
+   margin-left: -120px;
+   /* background-color: aqua; */
+   /* padding-left: -500px; */
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.c-row{
+    height: 500px;
+    width: 700px;
+   color:rgba(161, 170, 197, 0.76);
+   margin-bottom: 180px;
+   margin-left: -120px;
+   /* background-color: aqua; */
+   /* padding-left: -500px; */
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.my{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    width: fit-content;
+    font-size: 55px;
+    left: 100px;
+}
+
+
+
+
+
+
+
+.breadcrumb{
+     background: #eb134d;
+    color: #fff;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    padding: 5px 20px;
+    text-transform: uppercase;
+    font-size: 11px;
+    display: inline-block;
+    letter-spacing: 0.3px;
+    margin-left: 70px;
+    margin-bottom: 20px;
+    list-style: none;
+    border-radius: 4px;
+    width:100px;
+}
+.bg-image h1{
+    margin-left: 30px;
+    margin-bottom: 20px;
+    padding-top: 50px;
+    transform: rotateY(0px,0px,50px,50px);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.breadcrumb .active{
+    color: #bfbfbf;
+}
+.breadcrumb a {
+    color: #fff;
+}
+a {
+    transition: color .2s 
+ease-in-out;
+text-decoration: none;
+}
+
+breadcrumb li {
+    display: inline-block;
+}
+.our{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #eb134d;
+    font-style: italic;
+    font-size: 60px;
+}
+.mt-4{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+    .text-center .btn-warning:hover{
+    background-color: #eb134d;
+    color:white;
+    cursor: pointer;
+}
+.bg-image{
+    height: 500px;
+    background-size: cover;
+    opacity: 0.8;
+    position: relative;
+    overflow: hidden;
+    background: url(../img/download.jpg);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+}
+.bg-image:hover{
+    opacity: 1;
+    cursor: pointer;
+    transition: 3s;
+}
+
+
+
+.custom{
+    margin-top: 60px;
+    width:1300px; 
+    height:800px;
+    background-color: #FFEDDD;
+    z-index: 1;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.icon{
+    text-align: center;
+  font-size: 50px;
+}
+   .font-awesome{
+    font-size: 25px;
+   }
+.main{
+    background-color:#FFEDDD ;
+    margin-top: 50px;
+}
+
+h4{
+    padding-top: 30px;
+}
+.main h4{
+    color: #b63a3a;
+    font-family: 'Nunito', serif;
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 50px;
+    margin-right: 30px;
+
+}
+.main p{
+    font-size: 20px;
+}
+.image{
+    width: 300px;
+    height: 300px;
+    border-radius: 40px;
+    background-image: url(../img/services.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+ .footer{
+    background-color:#FFEDDD;
+    margin-top: 50px;
+    margin-bottom: 0;
+
+}
+.active{
+    text-decoration: none;
+}
+.copy{
+    background-color:#FFEDDD;
+    font-size: 20px;
+    color: rgb(17, 15, 15);
+    padding-bottom: 0;
+}
+
+.copy a{
+    background-color: #FFEDDD;
+    font-size: 20px;
+    text-decoration: none;
+    color: #eb134d;
+}
+/* .our{
+  padding-top: 10px;
+  background-image: url(../img/recipe.jpg);
+  height: 400px;
+  z-index: 1;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+} */
+ 
+/* * #services {
+    width: 100%;
+    float: left;
+    background-image: url(../img/grey-bg.png);
+    background-repeat: repeat;
+}
+
+mysection {
+    display: block;
+    unicode-bidi: isolate;
+}
+services .bottomwaves {
+    margin-top: -14px;
+}
+.bottomwaves {
+    width: 100%;
+    height: 15px;
+    background-image: url(../img//bottomwaves.png);
+    background-repeat: repeat-x;
+    position: absolute;
+    z-index: 25;
+    background-size: 44px;
+}
+.container {
+    width: 1200px;
+    margin: auto;
+    padding: 60px 0px 90px 0px;
+}
+
+titlesection h1 {
+    margin: 50px 20px;
+    text-align: center;
+}
+h1 {
+    color: #7d7d7d;
+    font-size: 50px;
+  
+    padding: 0px;
+    font-family: 'lobster_1.3regular';
+    font-weight: normal;
+}
+
+h1 {
+    display: block;
+   
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+
+    unicode-bidi: isolate;
+}
+#services .titlesection {
+    text-shadow: 3px 3px 0 rgba(223, 223, 223, 0.9);
+    background-image: url(../img/service1.png);
+}
+
+#services .titlesection {
+background-repeat: no-repeat;
+    background-position: center bottom;
+    margin-bottom: 20px;
+    background-size: 580px;
+}
+#services .titlesection {
+    text-shadow: 3px 3px 0 rgba(223, 223, 223, 0.9);
+    background-image: url(../img/services.png);
+    margin-bottom: 50px;
+}
+.grid_12 {
+    margin: 10px;
+    float: left;
+    display: inline;}
+#services img {
+    float: left;
+    margin: 20px;
+}
+.rotate{
+        transition: all 0.5s 
+ease;
+}  */

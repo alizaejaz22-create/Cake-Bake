@@ -1,0 +1,142 @@
+*{   
+    margin: auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: #FFEDDD;
+}
+
+ .font{
+    font-family: Charlemagne Std;
+    font-weight: 300px;
+    font-size: 20px;
+ }
+
+.color{
+    color: black!important;
+}
+
+.nav-link{
+    margin-right: 10px;
+    margin-left: 10px;
+    color: rgb(5, 5, 5);
+    text-transform: uppercase;
+    
+}
+.nav-link:hover{
+   color: #dd1d50!important;
+}
+.header{
+    width: 100%;
+    height: auto;
+    background-color: #FFEDDD;
+}
+
+.breadcrumb {
+  background: #eb134d;
+    color: #fff;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    padding: 5px 20px;
+    text-transform: uppercase;
+    font-size: 11px;
+    display: inline-block;
+    letter-spacing: 0.3px;
+     margin-left: 70px;
+    margin-bottom: 20px;
+    list-style: none;
+    border-radius: 4px;
+    width:100px;
+}
+
+.bg-image h1{
+    margin-left: 30px;
+    margin-bottom: 20px;
+    padding-top: 50px;
+    transform: rotateY(0px,0px,50px,50px);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.breadcrumb .active{
+    color: #bfbfbf;
+}
+.breadcrumb a {
+    color: #fff;
+}
+a {
+    transition: color .2s 
+ease-in-out;
+text-decoration: none;
+}
+
+breadcrumb li {
+    display: inline-block;
+}
+
+.mt-4{
+    font-size: 20px;
+}
+.text-center .btn-warning:hover{
+    background-color: #eb134d;
+    color:white;
+    cursor: pointer;
+}
+.bg-image{
+    height: 500px;
+    background-size: cover;
+    opacity: 0.8;
+    position: relative;
+    overflow: hidden;
+    background: url(../img/download.jpg);
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    margin-bottom: 50px;
+}
+
+.cake:hover{
+    opacity: 1;
+    transition: 3s;
+}
+.carousel-inner{
+    margin-top: 100px;
+    margin-bottom: 50px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    background-color:#FFEDDD;
+    margin-top: 50px;
+    margin-bottom: 0;
+
+}
+.active{
+    text-decoration: none;
+}
+.copy{
+    background-color:#FFEDDD;
+    font-size: 20px;
+    color: rgb(17, 15, 15);
+    padding-bottom: 0;
+}
+
+.copy a{
+    background-color: #FFEDDD;
+    font-size: 20px;
+    text-decoration: none;
+    color: #eb134d;
+}
